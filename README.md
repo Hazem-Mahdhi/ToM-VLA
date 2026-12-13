@@ -1,6 +1,6 @@
 # ToM-VLA: Theory-of-Mind Vision-Language-Action for Ambiguity-Aware Human-Robot Interaction
 
-> **Note:** : This repository is actively under development. 
+> **Note:** This repository is actively under development. 
 
 ---
 
